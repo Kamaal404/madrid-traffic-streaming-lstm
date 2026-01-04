@@ -1,0 +1,34 @@
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments and local tooling
+.venv/
+.env/
+venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Raw source datasets stay local
+data/raw/**/*.zip
+data/raw/**/*.csv
+data/raw/**/*.xml
+
+# Processed datasets and intermediate outputs
+data/processed/
+
+# Model artifacts and large binaries
+models/
+*.pt
+*.pkl
+*.h5
+*.dcat
